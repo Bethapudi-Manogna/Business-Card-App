@@ -1,0 +1,6 @@
+#colors.xml
+<resources>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="white">#FFFFFF</color>
+</resources>

@@ -1,0 +1,13 @@
+#themes.xml
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Your custom Business Card theme -->
+    <style name="Theme.BusinessCard" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your theme here -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+    </style>
+
+</resources>
